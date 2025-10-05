@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+
+[project]
+name = "trello-cli"
+version = "0.1.0"
+description = "CLI to add Trello cards with labels and a comment (no Trello SDK)."
+requires-python = ">=3.9"
+dependencies = ["click>=8.0","python-dotenv>=1.0","requests>=2.30"]
