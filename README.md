@@ -14,15 +14,12 @@ A small Python CLI to add a card with labels and an optional comment to a specif
 ## Requirements
 - Python 3.9+
 - Trello API key & token (no SDKs used). Create them from Trello:
-  - **Key**: https://trello.com/app-key
+  - **Key**: https://trello.com/power-ups/admin
   - **Token** (with at least `read,write` scopes)
 
 ## Install
 ```bash
 python -m venv .venv
-# Windows PowerShell: .\.venv\Scripts\Activate.ps1 
-#   (if needed: Set-ExecutionPolicy -Scope CurrentUser RemoteSigned)
-# macOS/Linux:
 source .venv/bin/activate
 
 pip install -r requirements.txt
@@ -55,6 +52,7 @@ Authentication via flags or env:
 
 ## Submission notes
 - See `DEVLOG.md` for my thought process.
+- See `NEXT_STEPS.md` for the next steps I will perform.
 - See `RESOURCES.md` for the handful of links I consulted.
 - See `AI_USAGE.md` for a short disclosure of AI usage (light touch).
 - See `TIMELOG.md` for an estimate of time spent.
